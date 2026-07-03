@@ -1,0 +1,3 @@
+#!/bin/bash -e
+# Acessa o bash do container "app" do docker compose
+docker compose exec app bash
